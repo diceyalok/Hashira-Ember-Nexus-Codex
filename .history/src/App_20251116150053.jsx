@@ -1,0 +1,21 @@
+import React from 'react'
+
+const App = () => {
+  return (
+    <div className='h-screen '>
+      <form className='flex p-10 '>
+        <input
+         type='text' 
+         placeholder='Enter notes headings' 
+         className='px-5 py-2 border-2 rounded'
+         />
+        <input
+         placeholder='Write details'
+          name='' id=''
+         />
+      </form>
+    </div>
+  )
+}
+
+export default App

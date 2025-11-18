@@ -1,0 +1,12 @@
+import React from 'react'
+
+const Card = (props) => {
+  return (
+    <div className='card'>
+      <div className='top'>
+        <img src={props.image} alt='card' />
+      </div>
+    </div>
+  )
+}
+export default Card

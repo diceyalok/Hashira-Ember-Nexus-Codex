@@ -1,0 +1,20 @@
+import React, { useState } from 'react'
+
+const App = () => {
+ 
+   const [num, setnum] = useState(20)
+   console.log(num)
+
+
+
+  return (
+    <div>
+      <h1>alok this side</h1>
+      <button>add</button>
+      <button>minus</button>
+    </div>
+   
+  )
+}
+
+export default App

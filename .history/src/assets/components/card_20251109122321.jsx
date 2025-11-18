@@ -1,0 +1,15 @@
+import React from 'react'
+import { Bookmark } from 'lucide-react'
+const Card = () => {
+  return (
+    <div className='card'>
+        <div className='top'>
+            <img src={props.image} alt='profile' />
+            <button>save<Bookmark size=</button>
+        </div>
+        
+         </div>
+  )
+}
+
+export default Card
